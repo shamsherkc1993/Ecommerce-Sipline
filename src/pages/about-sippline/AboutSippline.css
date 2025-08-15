@@ -1,0 +1,12 @@
+.aboutsiplinemain {
+  padding: 20px 150px;
+}
+.aboutsiplinemain h2 {
+  padding: 20px 0;
+}
+
+.aboutsiplinemain img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}

@@ -1,0 +1,39 @@
+.top-row {
+  padding: 10px 0px;
+  text-align: center;
+  background-color: #a84545;
+  color: #fff;
+  font-weight: 500;
+}
+.middle-row a {
+  text-decoration: none;
+  padding: 5px 10px;
+  color: #000;
+}
+
+.middle-row a:hover,
+.middle-row:focus {
+  text-decoration: none;
+  color: #a84545;
+}
+
+.logo {
+  font-size: 40px;
+}
+.right-section SVG {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.right-section SVG:hover,
+.right-section SVG:focus {
+  color: #a84545;
+}
+
+.cartNumber {
+  color: red;
+  font-size: 10px;
+  position: absolute;
+  top: 17px;
+  right: 110px;
+}

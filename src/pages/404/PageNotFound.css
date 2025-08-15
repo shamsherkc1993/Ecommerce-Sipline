@@ -1,0 +1,35 @@
+.notfound-container {
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #f8f8f8;
+  color: #333;
+}
+
+.notfound-container h1 {
+  font-size: 8rem;
+  margin-bottom: 10px;
+}
+
+.notfound-container p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.home-btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.home-btn:hover {
+  background-color: #005fcc;
+}

@@ -1,0 +1,39 @@
+.mainCol {
+  border: 1px solid #000;
+  text-align: center;
+  padding: 0;
+  width: 30%;
+  margin: 1%;
+}
+
+.mainCol img {
+  height: 200px;
+  width: 200px;
+}
+
+.productDetail {
+  background-color: #f6f1ea;
+  padding: 5px 0;
+  transition: 0.5s;
+}
+.dangerBtn {
+  margin-left: 2px;
+}
+.viewAllBtn {
+  width: 10%;
+  margin-left: 43%;
+}
+
+.productDetail:hover,
+.productDetail:focus {
+  background-color: rgb(228, 207, 207);
+  transition: 0.5s;
+}
+
+.productDetail h3 {
+  color: #a84545;
+}
+
+.productDetail p {
+  color: #5b5656;
+}

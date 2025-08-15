@@ -1,0 +1,33 @@
+.mainDiv {
+  padding: 0 150px;
+}
+
+.cartDetail h5 {
+  color: #8e8c8c;
+  font-size: 12px;
+}
+
+.imgSection {
+  display: flex;
+}
+.imgSection img {
+  height: 100px;
+  width: 100p;
+}
+
+.totalSection {
+  text-align: right;
+}
+
+.totalSection h5 {
+  color: rgb(218, 156, 137);
+}
+
+.yourCart {
+  padding: 50px 20px;
+}
+
+.imageProduct {
+  height: 100px;
+  width: 100px;
+}

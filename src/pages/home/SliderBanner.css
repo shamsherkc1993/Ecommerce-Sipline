@@ -1,0 +1,23 @@
+.carousel-wrapper {
+  width: 100%;
+  height: 100vh;
+}
+
+.slick-slide {
+  position: relative;
+}
+
+.slide-item img {
+  width: 100%;
+  height: 75vh;
+  object-fit: cover;
+  display: block;
+}
+
+.slide-btn {
+  position: absolute;
+  bottom: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
